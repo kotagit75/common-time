@@ -1,0 +1,75 @@
+name: Bug report
+description: Report a problem in the reference implementation or tooling
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a problem.
+        Please report security issues privately using the Security vulnerability contact link instead of a public issue.
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Specify the release, commit, or branch that you used.
+      placeholder: "Example: main / commit hash"
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Describe the steps needed to reproduce the problem.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: Describe what should have happened.
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Describe what happened, including any error messages.
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include the OS, runtime, browser, and relevant blockchain details.
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs and additional context
+      description: Include logs or a minimal reproduction if available. Do not include secrets.
+      render: text
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I have checked the existing issues.
+          required: true
+        - label: This is not a security vulnerability.
+          required: true

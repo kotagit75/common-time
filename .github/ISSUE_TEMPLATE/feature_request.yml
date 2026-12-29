@@ -1,0 +1,61 @@
+name: Feature request
+description: Propose a feature for the reference implementation, CLI, library, or development tooling
+title: "[Feature] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for your feature request.
+        If the proposal requires a specification change, please also review the specification proposal template.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: Explain the current problem and relevant background.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed feature
+      description: Describe the feature you would like to add.
+    validations:
+      required: true
+
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use case
+      description: Describe who would use this feature and in what situation.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Describe alternatives considered or current workarounds.
+    validations:
+      required: false
+
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Specification and compatibility impact
+      description: Describe the impact on existing specifications and implementations.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I have checked the existing issues and specifications.
+          required: true
+        - label: This proposal is relevant to the goals of Common Time.
+          required: true

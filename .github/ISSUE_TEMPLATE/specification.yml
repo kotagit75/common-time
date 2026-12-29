@@ -1,0 +1,75 @@
+name: Specification proposal or change
+description: Propose a change or report ambiguity or inconsistency in the Common Time specification
+title: "[Specification] "
+labels:
+  - specification
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for your specification proposal or report.
+        Please note that this project is experimental and the specification may change.
+
+  - type: input
+    id: specification
+    attributes:
+      label: Affected specification
+      description: Specify the affected specification document or section.
+      placeholder: "Example: CT-0003 § Calendar coordinates"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: proposal_type
+    attributes:
+      label: Type
+      options:
+        - New specification proposal
+        - Proposed change to an existing specification
+        - Ambiguous specification
+        - Inconsistency between specifications
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Explain the problem or background related to the current specification.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the proposed change or definition in detail.
+    validations:
+      required: true
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples
+      description: Include input/output examples, calculations, or concrete use cases if available.
+    validations:
+      required: false
+
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Compatibility impact
+      description: Describe the impact on existing specifications, implementations, or profiles.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I have checked the existing specifications and issues.
+          required: true
+        - label: I have explained why this specification change is needed.
+          required: true

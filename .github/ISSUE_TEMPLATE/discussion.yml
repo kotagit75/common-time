@@ -1,0 +1,57 @@
+name: Question or discussion
+description: Ask a question or start a design discussion about Common Time
+title: "[Discussion] "
+labels:
+  - discussion
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Questions and design discussions are welcome.
+        For a concrete specification change, please consider using the specification proposal template.
+
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options:
+        - Specification
+        - Implementation
+        - Usage
+        - Profile
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: reference
+    attributes:
+      label: Related specification or issue
+      description: Include any related specification, issue, or pull request.
+      placeholder: "Example: CT-0002 § Finality of a time position"
+    validations:
+      required: false
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Question or topic
+      description: Describe what you would like to ask or discuss.
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Background and context
+      description: Include relevant background, examples, or alternatives considered.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I have checked the existing issues and specifications.
+          required: true
