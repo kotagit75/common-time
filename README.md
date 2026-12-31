@@ -22,6 +22,11 @@ Common Time (hereinafter referred to as CT) is a verifiable time-position specif
 > - This project is experimental and has not reached a stable specification.
 > - Since the specifications are written based on the Japanese version, the English version will be provided after the specifications are finalized.
 
+## Documents
+
+- [ADR](docs/adr/README.md)
+- [Guidelines](docs/guidelines/README.md)
+
 ## Roadmap
 
 - [x] Write CT-0001
