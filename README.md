@@ -22,6 +22,19 @@ Common Time (hereinafter referred to as CT) is a verifiable time-position specif
 > - This project is experimental and has not reached a stable specification.
 > - Since the specifications are written based on the Japanese version, the English version will be provided after the specifications are finalized.
 
+## Roadmap
+
+- [x] Write CT-0001
+- [x] Write CT-0002
+- [x] Design CT-0003 and the standard unit system
+- [ ] Evaluate the readability and writability of the unit system, and finalize the rationale for its coefficients
+- [ ] CT-0004: Design the notation
+- [ ] CT-0005: Define the elements required for profiles
+- [ ] Create concrete profiles (e.g., Bitcoin, Ethereum)
+- [ ] CT-0006: Establish the versioning and governance policy
+- [ ] Create the reference implementation
+- [ ] Translate the specifications into English
+
 ## License
 
 | Material | Scope | License |
