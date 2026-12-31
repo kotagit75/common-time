@@ -40,4 +40,4 @@ Common Time (hereinafter referred to as CT) is a verifiable time-position specif
 | Material | Scope | License |
 | :--- | :--- | :--- |
 | Reference implementations | `reference-implementation/` | [MIT](LICENSE) |
-| Specifications and documentation | `specification/` `docs/` | [CC BY 4.0](LICENSE-DOCUMENTATION) |
+| Specifications and documentation | `README*.md` `specification/` `docs/` | [CC BY 4.0](LICENSE-DOCUMENTATION) |
